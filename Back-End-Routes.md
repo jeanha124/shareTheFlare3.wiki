@@ -3,38 +3,38 @@ Backend Routes
 
 HTML
 -------
--	``` GET / ``` ``` StaticPagesController#root```
+-``` GET / ``` ``` StaticPagesController#root```
 
 API Endpoints
 --------------
 
 ``` Users```
 
--	``` GET /api/users``` - returns the user information of displayed 
+-``` GET /api/users``` - returns the user information of displayed 
 
 ```Session```
 
--	``` POST /api/session``` - login
--	``` DELETE /api/session``` - logout
+-``` POST /api/session``` - login
+-``` DELETE /api/session``` - logout
 
 ``` Photos```
 
-- 	``` GET /api/photos``` - returns index of photos
--       ``` GET /api/photos/:id``` - returns photo
--       ``` POST /api/photos``` -uploads photo
--       ``` PATCH /api/photos/:id``` -edit photo
--       ``` DELETE /api/photos/:id``` -remove photo
+- ``` GET /api/photos``` - returns index of photos
+- ``` GET /api/photos/:id``` - returns photo
+- ``` POST /api/photos``` -uploads photo
+- ``` PATCH /api/photos/:id``` -edit photo
+- ``` DELETE /api/photos/:id``` -remove photo
 
 ```Albums```
 
-- 	``` GET /api/albums``` - returns index of albums that contains photos
--       ``` GET /api/albums/:id``` - returns album
--       ``` POST /api/albums``` - uploads album
--       ``` PATCH /api/albums/:id ``` - edit album
--       ``` DELETE /api/albums/:id ``` -remove album
+- ``` GET /api/albums``` - returns index of albums that contains photos
+- ``` GET /api/albums/:id``` - returns album
+- ``` POST /api/albums``` - uploads album
+- ``` PATCH /api/albums/:id ``` - edit album
+- ``` DELETE /api/albums/:id ``` -remove album
 
 ```Comments```
 
--	``` GET /api/comments``` -returns index of comments on picture
--       ``` POST /api/photos/:id/comments``` -post comment
--       ``` DELETE /api/comments/:id``` -delete comment
+- ``` GET /api/comments``` -returns index of comments on picture
+- ``` POST /api/photos/:id/comments``` -post comment
+- ``` DELETE /api/comments/:id``` -delete comment
