@@ -40,9 +40,9 @@ The components are organized as follows:
 	- Photo upload
 
 - ```/username/new_album```
-        - AlbumForm
+       - AlbumForm
 
 - ```/albums/albumId```
-        - AlbumShow
+       - AlbumShow
 
 
