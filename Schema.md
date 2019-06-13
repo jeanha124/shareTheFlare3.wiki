@@ -35,6 +35,8 @@ has_many :favorites **bonus**
 ``` 
 belongs to :owner
 belongs to :album
+has_one_attached :/picture
+has_many :photo_albums
 has_many :tags **bonus**
 has_many :comments
 has_many :favorites **bonus**
@@ -55,11 +57,12 @@ has_many :favorites **bonus**
 
 ``` 
 belongs to :owner
+has_many :photo_albums
 has_many :photos
 
 ```
 
-**PhotoAlbum** [Joins Table]
+**PhotoAlbums** [Joins Table]
 
 | Column Name | Data Type | Other |
 | :----------:| :-------: | :----:|
@@ -86,7 +89,7 @@ belongs_to :albums
 | updated_at  | datetime | not null |
 
 ``` 
-belongs_to :author
+belongs_to :commenter
 belongs_to :photo
 
 ```
